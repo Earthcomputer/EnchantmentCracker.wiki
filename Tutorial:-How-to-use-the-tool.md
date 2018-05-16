@@ -1,30 +1,36 @@
 # How to use the tool.
 
-Welcome, to the detailed tutorial of how to use the tool and it's functions. When correctly used, the tool provides enchantments that one desires within a single enchant. Let's get started.
+Welcome, to the detailed tutorial of how to use the tool and its functions. When correctly used, the tool provides enchantments that one desires within a single enchant. Let's get started.
 
 
-Before we get started, let's address things that must not be done during the process or to be avoided. 
-> 1. Do not do any activities that will gain or lose your experience or level (E.g Mob kills, mining coals, breeding and so on).
-> 2. Do not drop any items during the process (It will mess up the tool and you must require to re-do the whole process).
-> 3. Do not sprint or jump (It will create particles that will mess up the tool and you must require to re-do the whole process).
-> 4. Do not eat.
-> 5. Do not repair (It will change the experience).
-> 6. Do not break any blocks.
-> 7. Do not do anything except ones that are included in the process below. 
+Before we get started, let's address things that must be avoided throughout the process. Doing any of them will mean you will need to restart the entire process.
+> * Do not relog, change dimensions or die
+> * Do not kill any mobs
+> * Do not collect XP while a mending item is equipped
+> * Do not use unbreaking tools, weapons or armour
+> * Do not drop any items during the process (except when you're told to). If you want to empty your inventory, use a chest or other container
+> * Do not sprint or fall from a great height
+> * Do not eat or drink (in the game of course, irl is fine)
+> * Do not use an anvil
+> * Do not enchant anything (except when you're told to)
+> * Do not have any potion effects active, including beacons
+> * Do not use the `/give` command
 
 
 ## The preparation step
->* You must have the items that are mentioned and ones depending on which you want to enchant.
->* Your enchantment table must be in the middle of a 5 x 5 bookshelf with a single missing bookshelf as an entrance.
->* Your enchantment table must have 15 bookshelf to start with.
->* You must have at least 7 or more torches.
->* You must have at least 500 dummy blocks (Can be stones, dirt, anything that are easy access)
->* You must have all the levels beforehand (I suggest at least 35)
->* You must have all the Lapis Lazuli that is required for your crafting.
->* You must have 2 dummy tool according to the tool that will be enchanted (E.g Stone pickaxes to enchant a pickaxe).
+> * Make sure to prepare everything beforehand, as it will reduce the chance you will accidentally do something in the list above.
+> * You will need an enchanting table with some bookshelves around it. The more bookshelves you have, the easier it will be to crack the XP seed.
+> * You will need the items you want to enchant. These are the items you will keep afterwards. These will be called the "wanted items" for the rest of the tutorial.
+> * You will need a bunch of throwaway enchantable items (e.g. stone swords). The type of item doesn't matter as long as you can enchant it. These will be called the "dummy items" for the rest of the tutorial. You will need two more dummy items than wanted items.
+> * You will need some lapis lazuli, 4 per wanted item and then 2 extra.
+> * You will need a bunch of items to throw on the ground and pick back up again. At least 5 stacks is recommended. This can be any item.
+> * You will need a block to block off the bookshelves with (e.g. torches).
+> * Bear in mind that the inability to kill any mobs or have mending equipped makes collecting XP a problem. A zombie pigman XP farm is recommended since you don't kill the mobs directly, as long as you start it before you start following the instructions below. Otherwise you will need to collect all your levels before hand. You will need 4 levels of XP per wanted item, then 29 levels extra.
 
 ### Step one: Finding the Player Seed
-Go to the enchantment table, right click and put the dummy tool in the enchanting table. 
+Go to the enchantment table, place the dummy item in it and enchant it.
+
+Next, put another dummy item in the enchanting table, this time without enchanting it. 
 There will be slot 1, slot 2, slot 3 with different levels with different enchantments.
 Open the tool, then on the XP seed tab, you will fill in accordingly. 
 
@@ -35,8 +41,8 @@ Open the tool, then on the XP seed tab, you will fill in accordingly.
 > - Slot 3: 30
 
 Once everything is filled in, then you will press "Add info". 
-There will be a lot of seed that it will begin to search, wait until the process is finished.
-Once finished, you will place a torch between a bookshelf and the enchanting table to lower the book shelves number.
+There will be a lot of seeds that it will begin to search, wait until the process is finished.
+Once it's finished, place a torch between a bookshelf and the enchanting table to lower the number of bookshelves exposed to the enchanting table.
 Repeat the same step as the first one, but there will be different numbers.
 
 > E.g
@@ -45,12 +51,11 @@ Repeat the same step as the first one, but there will be different numbers.
 > - Slot 2: 8
 > - Slot 3: 28
 
-Reminder: Count the bookshelves that are connected to the enchanting table and not other ways.
+Reminder: Placing one torch doesn't always block exactly one bookshelf. If unsure, count the bookshelves that are connected to the enchanting table.
 
-> - Repeat the process over and over again until there is a player seed similarly to 9A1EB010. There will be six characters. 
-> - Place these characters into the XP Seed 1 slot on the Player Seed tab in the tool. 
-> - Once you have gotten that, place the dummy tool into the enchanting table and enchant with level one enchantment. 
-> - Throw away the dummy tool and destroy all torches that are placed without **sprinting** or **jumping**.
+> - Repeat the process over and over again until there is a player seed similar to `9A1EB010`. There will be eight digits. 
+> - Place these digits into the XP Seed 1 slot on the Player Seed tab in the tool (you can copy and paste it). 
+> - Once you have gotten that, place the dummy item into the enchanting table and enchant with level one enchantment.
 
 ### Step two: Finding the Player Seed
 Repeat step one. BUT, do not enchant anything once you have gotten the Player seed. Simply place that in the XP Seed 2 in the Player Seed tab in the tool and press Calculate.
@@ -59,31 +64,37 @@ Repeat step one. BUT, do not enchant anything once you have gotten the Player se
 Finally, you're almost there! Picking the desired enchantments. 
 Once the player seed is calculated, go the the **Manipulation** tab. In the manipulation tab, there will be Wanted, Not wanted, and Don't care. 
 
-In the Item section of Manipulation, you will put the tool that you will enchant. See below. 
+In the Item section of Manipulation, you will put the tool that you will enchant. Examples: 
 > - diamond_pickaxe
 > - diamond_sword
 > - diamond_axe
 
-You get the idea, it's the Minecraft tool name but for the commands. 
+You get the idea, it's the item ID used for commands, without the `minecraft:` prefix. A full list can be found [on the Minecraft Wiki](https://minecraft.gamepedia.com/Java_Edition_data_values/Item_IDs).
 
-Once this is written, DO NOT PRESS ANYTHING JUST YET.
-
-You will insert the desired enchantments in the Enchantment section. It should look something like this:
+Then, you can insert the desired enchantments in the Enchantment section. It should look something like this:
 > For example, for a sword:
 > sweeping 3
 > sharpness 4
 > unbreaking 3
 > fire_aspect 2
 
-Once you have selected an enchantment, add them using the Wanted button. If you want to remove them, simply type the same name in the Enchantment section and press Don't care button. 
+A full list of enchantment IDs can be found [on the Minecraft Wiki](https://minecraft.gamepedia.com/Enchanting/ID). These should also be specified without the `minecraft:` prefix.
+
+Once you have selected an enchantment, add them using the Wanted button. If you want to remove them, simply type the same name in the Enchantment section and press Don't care button.
+
+Not Wanted can be used if there's a specific enchantment you do *not* want.
 
 ### The final step.
 Once you have chose the desired enchantments for your desired tool, you will press **Calculate** under the **Manipulation** tab. Once it is pressed, there will be something like:
-> 0:54 B:15 S:3
-This means throw 54 items away from your inventory, and select the slot 3 with 15 bookshelves connected to the enchanting table. 
+> Throw 87 (1:23) B:15 S:3
+This means throw 87 items away from your inventory (which is 1 full stack + 23 extra items), and the wanted enchantment will be in slot 3 with 15 bookshelves connected to the enchanting table (it won't be there yet until you do the dummy enchantment in the next sentence!). Be sure to throw out all the items individually, without throwing out a stack at a time.
+Then, you enchant a dummy item to apply your changes to the XP seed.
 
-> If it says "No Dummy" it means no items are required to be thrown in order for the tool to work. 
+> If it says "No Dummy" it means you do not need to throw any items, and you skip enchanting the dummy item. On the other hand, if it says "Throw 0 items", you still have to enchant the dummy item.
 
-After then enchant using the values given by the tool once you have thrown your items. 
+After that enchant using the values given by the tool.
+
+### Repeat with more items
+You do not need to re-crack the seed every time you do an enchantment. Instead, to let the tool know you followed the final step, press **Done** in the manipulation tab. Then you can repeat the steps in the manipulation tab over and over again to enchant as many items as you like. If you don't press **Calculate** again without pressing **Done**, the tool assumes you did not throw any items and did not do the dummy enchant.
 
 Enjoy. 
