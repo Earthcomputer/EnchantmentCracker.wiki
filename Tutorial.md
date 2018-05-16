@@ -102,7 +102,7 @@ This means throw 87 items away from your inventory (which is 1 full stack + 23 e
 ### Repeat with more items
 You do not need to re-crack the seed every time you do an enchantment. Instead, to let the tool know you followed the final step, press **Done** in the manipulation tab. Then you can repeat the steps in the manipulation tab over and over again to enchant as many items as you like. If you don't press **Calculate** again without pressing **Done**, the tool assumes you did not throw any items and did not do the dummy enchant.
 
-### Step 5: Ending the process
+### Ending the process
 
 * You don't need to do anything special at the end.  The game will continue to function normally
 * If you do any of the prohibited actions, the process stops immediately.  You will need to start over from scratch.
