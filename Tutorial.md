@@ -12,7 +12,7 @@ Before we get started, let's address things that must be avoided throughout the 
 > * Do not sprint
 > * Do not take damage
 > * Do not fall
-> * Do not eat or drink (in the game of course, irl is fine)
+> * Do not eat or drink ~~(in the game of course, irl is fine)~~
 > * Do not use an anvil
 > * Do not enchant anything (except when you're told to)
 > * Do not have any potion effects active, including beacons
