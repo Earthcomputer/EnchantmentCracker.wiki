@@ -1,4 +1,4 @@
-EnchantmentCracker is a tool for Minecraft, compatible with the latest full release (version 1.15.2) that allows you to manipulate the enchantment table easily and reliably.  It uses information gathered by the user to figure out the current random numbers the game is using, and can reliably predict what numbers will come next.
+EnchantmentCracker is a tool for Minecraft, compatible with the latest full release (version 1.16.4) that allows you to manipulate the enchantment table easily and reliably.  It uses information gathered by the user to figure out the current random numbers the game is using, and can reliably predict what numbers will come next.
 
 &nbsp;
 
